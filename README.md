@@ -8,6 +8,7 @@ um único comando.
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
 ![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green.svg)
+[![Security & LGPD](https://img.shields.io/badge/Security-SECURITY.md-0EA5E9.svg)](SECURITY.md)
 ![CI](https://github.com/pedrombz/analise-inscricoes-ifce/actions/workflows/ci.yml/badge.svg)
 
 ## Sumário
